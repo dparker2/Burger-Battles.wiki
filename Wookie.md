@@ -1,11 +1,16 @@
 # Ideas
+# Burger RTS
 
-* Resources?
-* Units?
-* Time period?
-* Buildings?
-* Novel ideas?
-* Game theme?
+* Resources
+  * Meat
+  * Veggies
+  * Oil
+* Units
+  * Hot dog siege
+  * French fry ballista
+  * ?
+* Buildings
+  * ?
 * NAME?
 
 # Tools
